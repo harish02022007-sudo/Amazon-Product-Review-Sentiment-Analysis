@@ -1,0 +1,54 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints & test caches
+.ipynb_checkpoints/
+.pytest_cache/
+pytest-cache-files-*/
+
+# Large Datasets & Trained Model Artifacts
+# Keep .gitkeep and small demo sample if desired, ignore user uploads & trained binaries
+data/*.csv
+!data/.gitkeep
+!data/sample_amazon_reviews.csv
+models/*.joblib
+models/*.pkl
+models/model_history.json
+!models/.gitkeep
+reports/*.csv
+reports/*.html
+!reports/.gitkeep
+
+# Streamlit secrets
+.streamlit/secrets.toml
